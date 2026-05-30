@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #b7f0ff, #d4ffe3);
+    min-height: 100vh;
+    color: #1b3c4b;
+}
+
+/* ENCABEZADO */
+
+header{
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+    animation: aparecer 1s ease;
+}
+
+header h1{
+    font-size: 3rem;
+    color: #0077b6;
+}
+
+header p{
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* CONTENIDO */
+
+main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* TARJETA BIENVENIDA */
+
+.bienvenida{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: subir 1s ease;
+}
+
+.bienvenida h2{
+    color: #0096c7;
+    margin-bottom: 15px;
+}
+
+/* DOCUMENTOS */
+
+.documentos h2{
+    margin-bottom: 20px;
+    color: #008000;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card{
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h3{
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+.card p{
+    margin-bottom: 20px;
+}
+
+.card a{
+    text-decoration: none;
+    background: #00b4d8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card a:hover{
+    background: #0077b6;
+}
+
+/* FOOTER */
+
+footer{
+    width: 100%;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #1b3c4b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ANIMACIONES */
+
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subir{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.informacion{
+
+    background: rgba(255,255,255,0.4);
+
+    backdrop-filter: blur(15px);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    margin-bottom: 40px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    animation: subir 1s ease;
+}
+
+.informacion h2{
+
+    color: #0077b6;
+
+    margin-bottom: 15px;
+
+    font-size: 30px;
+}
+
+.informacion p{
+
+    line-height: 1.8;
+
+    font-size: 18px;
+
+    color: #1b3c4b;
+}
+.galeria{
+
+    margin-bottom: 50px;
+}
+
+.galeria h2{
+
+    color: #0077b6;
+
+    margin-bottom: 20px;
+}
+
+.contenedor-imagenes{
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 20px;
+}
+
+.contenedor-imagenes img{
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: contain;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+    transition: 0.4s;
+}
+
+.contenedor-imagenes img:hover{
+
+    transform: scale(1.05);
+
+    filter: brightness(1.1);
+}
